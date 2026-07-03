@@ -1,0 +1,33 @@
+# Python
+*.py[cod]
+__pycache__/
+*.env
+.env.*
+.venv/
+venv/
+*.sqlite3
+
+# Node
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Build
+dist/
+build/
+frontend/dist/
+frontend/node_modules/
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

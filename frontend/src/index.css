@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', sans-serif;
+  font-feature-settings: 'ss01' on, 'cv11' on;
+  background-color: #09090f;
+  color: #f0f4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(16, 163, 127, 0.16), transparent 22%),
+              radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0.08), transparent 28%),
+              #09090f;
+  color: #e5e7eb;
+}
+
+body.light {
+  color-scheme: light;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body::selection {
+  background: rgba(16, 163, 127, 0.35);
+  color: #ffffff;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::placeholder {
+  color: #94a3b8;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.32);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+.prose :where(table) {
+  width: 100%;
+}
+
+.prose table {
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.prose table th,
+.prose table td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 1rem;
+}
+
+.prose table th {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.prose code {
+  white-space: pre-wrap;
+}
